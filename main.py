@@ -4,7 +4,14 @@ from bakery import assert_equal
 
 # Website information
 set_website_title("Bridge Test Logger")
-
+set_site_information(
+    "Matthew Lerman",
+    "A website for recording model bridge tests and comparing "
+    "their strength-to-weight ratios.",
+    "Drafter documentation and CISC106 course materials.",
+    "Bridge Test Logger planning worksheet.",
+    []
+)
 # --------------------------------------------------
 # DATA CLASSES
 # --------------------------------------------------
