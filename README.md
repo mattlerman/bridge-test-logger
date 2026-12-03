@@ -1,2 +1,3 @@
 # drafter-deployment-template-v1
-Your first Drafter website!
+[Click here to open my site!
+](https://mattlerman.github.io/bridge-test-logger/)
